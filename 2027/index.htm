@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- for twitter -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="HTML年賀状2027">
+<meta property="og:description" content="legrsのHTML年賀状 2027年版です 正規分布おみくじ付！">
+<!--<meta property="og:url" content="https://legrs.github.io/nengajo/2027/index.htm">-->
+<meta property="og:image" content="https://legrs.github.io/nengajo/2027/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@legrs4073" />
+<meta name="twitter:domain" content="legrs.github.io"/>
+<meta name="twitter:title" content="HTML年賀状2027" />
+<meta name="twitter:description" content="legrsのHTML年賀状 2027年版です 正規分布おみくじ付！" />
+<meta name="twitter:image" content="https://legrs.github.io/nengajo/2027/card.png" />
+
+
+<title>legrsのHTML年賀状2027</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<body>
+
+<div id="stage">
+  <div id="card">
+
+      <div class="face active" id="face-cover">
+        <img src="cover.svg" alt="年賀状 表紙です">
+        <button id="message-btn" type="button"></button>
+        <div id="message">
+        </div>
+
+        <div id="omikuji">
+                <svg id="omikuji-curve" viewBox="0 0 300 72" preserveAspectRatio="none" aria-label="正規分布の曲線"></svg>
+                <button id="omikuji-btn" type="button">引く</button>
+                <div id="omikuji-result">
+                    <div id="omikuji-fortune">？</div>
+                    <div id="omikuji-sigma">-</div>
+            </div>
+        </div>
+      </div>
+
+      <main class="face" id="face-paper">
+        <h1 class="title">年賀状2027</h1>
+        <div class="author">legrs4073, 2026-12-29</div>
+
+        <div id="paper-en">
+            <div class="abstract">
+              <b>Abstract</b>　本年賀状では，新年の祝辞を述べるとともに，
+Gregorian year 2026 における注目すべき成果・出来事を報告する．
+            </div>
+
+                <h2>1  New Year's Salutation</h2>
+                <p>新年あけましておめでとうございます．今年もよろしくお願いいたします．</p>
+
+                <h2>2  A Review of the Gregorian year 2026</h2>
+            <div class="ncm">
+                <h3>2.1 Simple Astronomical Spectroscope FUKASIS</h3>
+                <p>I have developed a simple astronomical spectroscope <i>"FUKASIS"</i>.
+                The imaging, processing, and calibration systems are integrated into a smartphone, allowing observations to be completed using a <i>FUKASIS-app</i>.
+It achieves a wavelength resolution of <i>R</i> &lt; 600 while being able to be built for around 35,000 yen.
+It was released on GitHub on May 8th.<sup>1</sup></p>
+                <h3>2.2 Typst</h3>
+                <p>
+                From year 2026, I have been devoted to an exceptionally excellent document generation (typesetting) system called <i>Typst</i>.
+As an experiment, I recorded my third-year high school physics class notes using this.
+They total 49 pages and have already been published.<sup>2</sup>
+All documents created this year<sup>3</sup> were made using Typst. 
+As it is a highly versatile system, I strongly recommend its use.
+</p>
+                <h3>2.3 Kemono Friends</h3>
+                <p>
+                I appreciated the anime <i>Kemono Friends</i>, created by YAOYOROZU CO.,LTD.<sup>4</sup>.
+I highly praised it as an experience where the brain feels the utmost sense of security, 
+isolated from the real world and achieved through a post-apocalyptic Sci-Fi worldview 
+combined with masterful visual and sound production.
+</p>
+
+<div class="imgbox">
+    <figure>
+        <img src="./m42_1_minimum.jpg" >
+        <p>Fig.1:Spectrum of the Nebula M42 taken with FUKASIS.</p>
+    </figure>
+    <figure>
+        <img src="./m45_visual.jpg" >
+        <p>Fig.2:The doujinshi distributed. All 100 pages are generated with Typst.</p>
+    </figure>
+    <figure>
+        <img src="./sarval_chan_yuki.jpg" >
+        <p>Fig.3:Serval-chan drawn by the author on a snow surface.</p>
+    </figure>
+</div>
+
+<hr style="width:30%;margin-left:0;border:none;height:0.9px;background-color:#000;">
+<div class="footnote">
+    <p><sup>1</sup><a href="https://github.com/legrs/fukasis">https://github.com/legrs/fukasis</a>
+    <p><sup>2</sup><a href="https://legrs.github.io/physics_notes/electromagnetism.pdf">https://legrs.github.io/physics_notes/electromagnetism.pdf</a>
+    <p><sup>3</sup><a>including doujinshi, reports, slides, and this letter</a>
+    <p><sup>4</sup><a>An animation production company that existed until 2020</a>
+</div>
+            </div>
+        </div>
+
+        <div id="paper-ja">
+            <div class="abstract">
+              <b>Abstract</b>　本年賀状では，新年の祝辞を述べるとともに，
+Gregorian year 2026 における注目すべき成果・出来事を報告する．
+            </div>
+
+                <h2>1  New Year's Salutation</h2>
+                <p>新年あけましておめでとうございます．今年もよろしくお願いいたします．</p>
+
+                <div id="ja">
+                <h2>2  A Review of the Gregorian year 2026</h2>
+                <h3>2.1 可視光簡易天体用分光器FUKASIS</h3>
+                <p>天体用の簡易分光器「FUKASIS」を制作した．
+撮像・処理・校正のシステムをスマートフォンに統合していて，専用アプリで観測が完結する．
+波長分解能 <i>R</i> &lt; 600 を達成しながら，三万円程度で制作できる．
+5月8日にGithubにて公開<sup>1</sup>．</p>
+                <h3>2.2 Typst</h3>
+                <p>
+今年から「Typst」と呼ばれる，非常に優れた文書生成(組版)システムを愛用している．
+試験的に三年次の高校物理の授業ノートもTypstで記録した．
+合計49頁となり，公開済みである<sup>2</sup>．
+今年作成した文書<sup>3</sup> はすべてTypst
+によるものである．汎用性の高いシステムであり，利用を強く推奨する．
+</p>
+                <h3>2.3 けものフレンズ</h3>
+                <p>
+ヤオヨロズ<sup>4</sup>の制作したアニメーション「けものフレンズ」
+を視聴した．
+ポスト・アポカリプスSF的世界観と，
+巧みな映像・音作りで実現された，現実世界から隔絶された
+"脳が最も安心できる体験"と高く評価した．
+視聴による不可逆的な思考の変化を観測している．
+視聴を強く推奨する．
+</p>
+
+<div class="imgbox">
+    <figure>
+        <img src="./m42_1_minimum.jpg" >
+        <p>Fig.1:FUKASISで撮影したオリオン大星雲M42のスペクトル</p>
+    </figure>
+    <figure>
+        <img src="./m45_visual.jpg" >
+        <p>Fig.2:頒布した部誌．100頁全てをtypstで生成している</p>
+    </figure>
+    <figure>
+        <img src="./sarval_chan_yuki.jpg" >
+        <p>Fig.3:積雪面に著者により描画されたサーバルちゃん．</p>
+    </figure>
+</div>
+
+<hr style="width:30%;margin-left:0;border:none;height:0.9px;background-color:#000;">
+<div class="footnote">
+    <p><sup>1</sup><a href="https://github.com/legrs/fukasis">https://github.com/legrs/fukasis</a>
+    <p><sup>2</sup><a href="https://legrs.github.io/physics_notes/electromagnetism.pdf">https://legrs.github.io/physics_notes/electromagnetism.pdf</a>
+    <p><sup>3</sup><a>部誌，レポート，発表スライド，本年賀状，を含む</a>
+    <p><sup>4</sup><a>2020年まで存在したアニメーション制作会社</a>
+</div>
+<div>
+        </div>
+      </main>
+
+  </div>
+</div>
+
+<div id="ui">
+    <button id="hp-btn" type="button">HPへ</button><br>
+    <button id="flip-btn" type="button">裏返す</button><br>
+    <button id="qm-btn" type="button">個別ﾒｯｾｰｼﾞ</button><br>
+  <button id="lang-btn" type="button">JA/EN</button>
+</div>
+<script src="script.js">
+</script>
+</body>
+</html>
