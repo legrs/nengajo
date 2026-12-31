@@ -35,7 +35,7 @@ try {
 const PAGE_WIDTH_PT = 283;  // はがき238pt
 function fitCard() {
   const zoom = devicePixelRatio / baseDpr;  // zoom rato
-    const ratio = 0.90;
+    const ratio = 0.94;
   const w = Math.min(innerWidth * ratio, innerHeight * ratio/ 1.41421) * zoom;
   cardEl.style.width = w + 'px';
   cardEl.style.height = (w * 1.41421) + 'px';
