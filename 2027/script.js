@@ -9,12 +9,12 @@ function b64urlDecode(s) {
 const params = new URLSearchParams(
   location.hash.length > 1 ? location.hash.slice(1) : location.search);
 //const to = params.get('to');
-const msg = params.get('m') ? b64urlDecode(params.get('m'));
-//if (to) document.getElementById('dedication').textContent = to + ' へ';
-if (msg) {
-  const el = document.getElementById('message');
-  el.textContent = msg;              // innerHTML は使わない
-  el.style.display = 'block';
+if(params.get('m')){
+    const msg = b64urlDecode(params.get('m')) ;
+    //if (to) document.getElementById('dedication').textContent = to + ' 様';
+      const el = document.getElementById('message');
+      el.textContent = msg;              // innerHTML は使わない
+      el.style.display = 'block';
 }
 
 /*
