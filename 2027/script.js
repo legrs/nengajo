@@ -1,4 +1,5 @@
 
+let msg = ""
 //   hash fragmentでmessage inedx.htm#m=base64
 function b64urlDecode(s) {
   s = s.replace(/-/g, '+').replace(/_/g, '/');
@@ -10,7 +11,7 @@ const params = new URLSearchParams(
   location.hash.length > 1 ? location.hash.slice(1) : location.search);
 //const to = params.get('to');
 if(params.get('m')){
-    const msg = b64urlDecode(params.get('m')) ;
+    msg = b64urlDecode(params.get('m')) ;
     //if (to) document.getElementById('dedication').textContent = to + ' 様';
       const el = document.getElementById('message');
       el.textContent = msg;              // innerHTML は使わない
@@ -176,5 +177,4 @@ cardEl.addEventListener('touchend', e => {
   touchX = touchY = null;
 }, { passive: true });
 
-    document.getElementById('message').classList.toggle('open');
-
+if(msg != "") document.getElementById('message').classList.toggle('open');
